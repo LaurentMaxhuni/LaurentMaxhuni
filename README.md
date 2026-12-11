@@ -5,6 +5,7 @@
   <a href="https://www.linkedin.com/in/laurent-maxhuni-56a394304/"><img src="https://img.shields.io/badge/LinkedIn-11152F?style=flat-square&labelColor=0A0F2B&logo=linkedin&logoColor=B7BCFF" alt="LinkedIn"></a>
   <a href="https://laurentmaxhuni.runs-on.dev/blog"><img src="https://img.shields.io/badge/Writing-11152F?style=flat-square&labelColor=0A0F2B&logo=readdotcv&logoColor=B7BCFF" alt="Writing"></a>
   <a href="https://github.com/LaurentMaxhuni?tab=followers"><img src="https://img.shields.io/github/followers/LaurentMaxhuni?style=flat-square&label=followers&labelColor=0A0F2B&color=B7BCFF" alt="GitHub followers"></a>
+  <a href="https://user-badge.committers.top/kosovo/LaurentMaxhuni"><img src="https://user-badge.committers.top/kosovo/LaurentMaxhuni.svg" alt="committers.top badge"></a>
 </p>
 
 ### I build useful software and explore how things work.
