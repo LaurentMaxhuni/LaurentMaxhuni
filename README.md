@@ -42,8 +42,6 @@ I’m Laurent, a developer from Vushtrri, Kosovo. I build web products, AI tools
 
 </details>
 
-<br>
-
 ### Beyond web apps
 
 - **Programming languages.** Developing [Ubi](https://github.com/LaurentMaxhuni/ubi-lang) and exploring the compiler, runtime, and UI foundations behind a language.
@@ -53,9 +51,6 @@ I’m Laurent, a developer from Vushtrri, Kosovo. I build web products, AI tools
 <br>
 
 <img src="assets/stack.png" width="100%" alt="What I build with: TypeScript, JavaScript, Python, Rust, React, Next.js, Node.js, NestJS, PostgreSQL, Prisma, REST APIs, Docker, Git, Vercel, LLM engineering, local LLM deployment">
-
-<br><br>
-
 <img src="assets/record.png" width="100%" alt="Competition record: 2026 1st place National Physics Competition; 2026 1st place Communal Physics Competition; 2025 3rd place National Physics Competition; 2025 1st place Communal Physics Competition; 2023 1st place Communal Math Olympiad">
 
 <br>
